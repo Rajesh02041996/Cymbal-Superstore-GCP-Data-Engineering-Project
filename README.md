@@ -21,11 +21,11 @@ It is inspired by hands-on labs from Google Cloud learning paths and rebuilt wit
 
 ### 🔄 End-to-End Workflow
 
-![Workflow Diagram](docs/workflow_diagram.png)
+![Workflow Diagram](workflow.png)
 
 ### 🔧 ETL Pipeline Design
 
-![ETL Pipeline](docs/etl_pipeline_diagram.png)
+![ETL Pipeline](etlpipelines.png)
 
 ---
 
